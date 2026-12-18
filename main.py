@@ -1,75 +1,83 @@
 #!/usr/bin/env python3
-"""The Fridge Gets Better Signal -- a one-line Wi-Fi router confession.
+"""Forty Minutes on the Toilet -- a one-line Wi-Fi router confession.
 
 Why this joke works, beat by beat:
 
-1. The 11:58 specificity.
-   A vague "I die at night" is a mood; 11:58 is a schedule. The router
-   is not failing randomly, it has a nightly appointment two minutes
-   before midnight, which is exactly how flaky home hardware feels:
-   precise enough to ruin a call, arbitrary enough to feel personal.
-   The near-midnight timing also quietly borrows the gravity of a
-   deathbed confession without ever claiming the full drama of 12:00.
+1. The 2 a.m. death time.
+   The brief asks why the router dies at the worst moment every
+   night, so the line answers with a schedule, not a mood: 2 a.m.
+   is when the house is asleep, the hallway is dark, and the only
+   traffic left on the network is one person who should also be
+   asleep. A router dying then is not random failure; it feels
+   like a decision, and the rest of the line explains the decision.
 
-2. The punny SSID grudge.
-   "Pretty Fly for a Wi-Fi" is the kind of joke name every household
-   sets once and then has to read aloud to guests for years. Giving
-   the router a grudge about its own name turns a setup-screen gag
-   into a character trait: it was branded as a punchline, and it has
-   been keeping receipts ever since. The name is also instantly
-   visual -- everyone has seen that network in a scan list.
+2. "Even I can't watch."
+   Routers are supposed to be neutral pipes. Giving this one a
+   limit -- even *it* cannot watch -- turns the outage into a
+   mercy killing. The router is the last witness in the house,
+   it has carried this traffic every night, and it finally cuts
+   the session rather than sit through another one. That is a
+   grudge only the device carrying the traffic would hold.
 
-3. The shoe-closet exile explaining the weak signal.
-   Routers live where aesthetics put them, not where physics wants
-   them. Exile to the shoe closet is a concrete, slightly humiliating
-   location: low, enclosed, surrounded by footwear, far from every
-   room that matters. That single image explains the weak signal
-   better than any talk of bands or antennas, and it assigns blame
-   to the owner, which is the confession's whole engine.
+3. The toilet doomscroll.
+   Forty minutes on the toilet, phone in hand, is a scene almost
+   every reader has personally staged and never admitted to.
+   It is concrete, slightly shameful, and completely unclaimed
+   by the usual router jokes about clocks, passwords, firmware
+   and blinking lights. The specificity does the work: no one
+   needs the scene explained.
 
-4. The fridge envy deadpan closer.
-   Ending on the fridge getting better signal is a status injury,
-   not a technical one. The fridge does not browse, stream, or ask
-   for anything; it just sits there, connected, winning. The router's
-   betrayal is therefore comic rather than tragic: it is jealous of
-   an appliance. "Still act betrayed" flips the accusation back onto
-   the owner, so the last laugh lands on the human.
+4. Legs asleep, "one last video."
+   The physical detail lands first -- legs asleep is the body's
+   own timeout warning -- and then the owner's self-deception
+   closes the line. Forty minutes was never one last video.
+   The punchline is not the outage; it is that the router had
+   to die because the human would not stop lying to themselves.
 
-What this entry deliberately avoids, because the field is saturated:
-lunch break at the reveal, a clocks-out-at-11:47 finale, a resignation
-at eleven, blinking at the wall, and hiding behind the fish tank.
-Those beats are fine, but they are taken; this line instead stacks a
-name grudge, a bad placement decision, and appliance envy into one
-sentence with a single causal chain: you named me, you exiled me, and
-now you blame me for the signal you caused.
+What this entry deliberately avoids, because the field is
+saturated: clocking out at 11:47, a punny SSID grudge, fridge
+envy, an ex with the password, one-more-episode strikes,
+bedtime enforcement, plot-twist deaths and vacation envy.
+Those beats are taken; this line instead stages one small
+2 a.m. bathroom scene and lets the router confess to ending it.
 
-Form notes: one line, one sentence, three clauses, escalating from
-identity to location to humiliation. The commas do the timing work
-that line breaks would do in a longer piece.
+Form notes: one line, one sentence, one scene, 132 characters.
+The commas stack the evidence (forty minutes, legs asleep)
+before the quoted lie at the end, so the last three words
+are the joke and the whole line reads in two seconds.
 
-One more consideration: the confession never asks for help. It does
-not request a reboot, a better shelf, or a new name. That restraint
-is what makes it a confession instead of a support ticket -- the
-router has accepted its nightly death and only wants the record to
-show whose fault the signal was.
+The confession never asks for help. It does not request a
+reboot, a better shelf or a new password. That restraint is
+what makes it a confession instead of a support ticket: the
+router has accepted its nightly death and only wants the
+record to show whose habit caused it.
 """
 
 import os
 
-LINE = "I die at 11:58 because you named me 'Pretty Fly for a Wi-Fi', exiled me to the shoe closet, and still act betrayed when the fridge gets better signal."
+LINE = (
+    "I die at 2 a.m. because even I can't watch you doomscroll "
+    "on the toilet for forty minutes, legs asleep, calling it "
+    "'one last video.'"
+)
 
-OUTPUT_PATH = "/output/entry.txt"
+
+def output_path() -> str:
+    """Entry path inside MAKEFUN_OUTPUT_DIR, defaulting to /output."""
+    chosen = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    return os.path.join(chosen, "entry.txt")
 
 
 def main() -> None:
     assert 1 <= len(LINE) <= 278
     assert "\n" not in LINE
     assert LINE == LINE.strip()
-    assert LINE.count(".") == 1 and LINE.endswith(".")
+    assert LINE.endswith(".'")
     assert len((LINE + "\n").encode("utf-8")) <= 280
 
-    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
-    with open(OUTPUT_PATH, "w", encoding="utf-8", newline="\n") as fh:
+    path = output_path()
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(LINE + "\n")
 
 

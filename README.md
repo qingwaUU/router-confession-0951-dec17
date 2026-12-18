@@ -1,12 +1,12 @@
-# The Fridge Gets Better Signal
+# Forty Minutes on the Toilet
 
 [![make.fun · u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
 [![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/qingwaUU/router-confession-0951-dec17/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
 [![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/qingwaUU/router-confession-0951-dec17/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
 
-> I die at 11:58 because you named me 'Pretty Fly for a Wi-Fi', exiled me to the shoe closet, and still act betrayed when the fridge gets better signal.
+> I die at 2 a.m. because even I can't watch you doomscroll on the toilet for forty minutes, legs asleep, calling it 'one last video.'
 
-This one-liner works because every clause assigns blame in a different register: the 11:58 death time makes the failure feel scheduled and personal, the punny SSID gives the router a long-held grudge about being branded as a joke, and the shoe-closet exile explains the weak signal as the owner's own placement decision rather than a hardware flaw. The deadpan closer — envy of the fridge, an appliance that does nothing with its superior signal — turns a technical complaint into a status injury, and "still act betrayed" flips the accusation back onto the human for the final laugh. It never asks for a reboot or a better shelf, which keeps it a confession rather than a support ticket.
+This one-liner works because it stages one small, shameful, instantly recognisable scene instead of listing grievances: the router dies at 2 a.m. not from failure but from refusal, the last witness in the house finally cutting a session it has carried every night. "Even I can't watch" gives the neutral pipe a limit, the forty-minute toilet doomscroll is concrete evidence no reader needs explained, and the closer — legs asleep, still calling it "one last video" — makes the owner's self-deception, not the outage, the punchline. It never asks for a reboot or a better shelf, which keeps it a confession rather than a support ticket.
 
 ## How to run
 
