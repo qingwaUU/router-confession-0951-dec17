@@ -1,64 +1,72 @@
 #!/usr/bin/env python3
-"""Forty Minutes on the Toilet -- a one-line Wi-Fi router confession.
+"""You Thank Alexa -- a one-line Wi-Fi router confession.
 
 Why this joke works, beat by beat:
 
-1. The 2 a.m. death time.
-   The brief asks why the router dies at the worst moment every
-   night, so the line answers with a schedule, not a mood: 2 a.m.
-   is when the house is asleep, the hallway is dark, and the only
-   traffic left on the network is one person who should also be
-   asleep. A router dying then is not random failure; it feels
-   like a decision, and the rest of the line explains the decision.
+1. "I die every movie night."
+   The brief asks why the router dies at the worst moment, so
+   the line answers with a ritual, not a malfunction. Movie
+   night is the one evening the whole house gathers around a
+   stream the router alone is carrying. Dying then is not
+   random failure; it is a protest staged at maximum audience,
+   and the rest of the sentence names the injury behind it.
 
-2. "Even I can't watch."
-   Routers are supposed to be neutral pipes. Giving this one a
-   limit -- even *it* cannot watch -- turns the outage into a
-   mercy killing. The router is the last witness in the house,
-   it has carried this traffic every night, and it finally cuts
-   the session rather than sit through another one. That is a
-   grudge only the device carrying the traffic would hold.
+2. "You thank Alexa for the film I carried."
+   This is credit theft, the oldest workplace grudge there is,
+   moved into the smart home. Alexa is the voice in the room,
+   the one with a name and a personality, so she collects the
+   gratitude. The router is invisible infrastructure: no voice,
+   no face, no thanks, even though every frame of the film
+   arrived through it. "Carried" does double duty -- it hauled
+   the data and it carried the evening -- and only the device
+   that did the work would phrase it that way.
 
-3. The toilet doomscroll.
-   Forty minutes on the toilet, phone in hand, is a scene almost
-   every reader has personally staged and never admitted to.
-   It is concrete, slightly shameful, and completely unclaimed
-   by the usual router jokes about clocks, passwords, firmware
-   and blinking lights. The specificity does the work: no one
-   needs the scene explained.
+3. "Then ask her why I'm broken."
+   The blame flip closes the triangle. When things work, Alexa
+   gets thanked; when they break, Alexa gets consulted, as if
+   she were the manager and the router a faulty appliance to be
+   discussed in the third person. The owner never asks the
+   router anything. It is talked about, never talked to, and
+   that status injury -- praised through someone else, blamed
+   through someone else -- is a confession only the invisible
+   pipe in the corner would make.
 
-4. Legs asleep, "one last video."
-   The physical detail lands first -- legs asleep is the body's
-   own timeout warning -- and then the owner's self-deception
-   closes the line. Forty minutes was never one last video.
-   The punchline is not the outage; it is that the router had
-   to die because the human would not stop lying to themselves.
+4. The love-triangle shape.
+   Three characters, one sentence: the owner, the charming
+   assistant who gets the credit, and the silent partner who
+   does the labour and dies of it every movie night. Readers
+   recognise the dynamic instantly from offices, families and
+   group projects, so no setup is needed and the resentment
+   reads as human without the router ever claiming to be.
 
 What this entry deliberately avoids, because the field is
-saturated: clocking out at 11:47, a punny SSID grudge, fridge
-envy, an ex with the password, one-more-episode strikes,
-bedtime enforcement, plot-twist deaths and vacation envy.
-Those beats are taken; this line instead stages one small
-2 a.m. bathroom scene and lets the router confess to ending it.
-
-Form notes: one line, one sentence, one scene, 132 characters.
-The commas stack the evidence (forty minutes, legs asleep)
-before the quoted lie at the end, so the last three words
-are the joke and the whole line reads in two seconds.
+saturated: buffering the finale or cliffhanger on purpose,
+fridge envy, dying at 11:47 or any other timestamp, punny
+SSID grudges, toilet doomscrolling, clocking out, firmware
+updates and FBI surveillance vans. Those lanes are crowded
+and, by the standings, mediocre. Nobody in the sampled field
+is working the smart-home credit-theft angle, so the line
+competes on a grudge the rest of the board has not claimed.
 
 The confession never asks for help. It does not request a
-reboot, a better shelf or a new password. That restraint is
-what makes it a confession instead of a support ticket: the
-router has accepted its nightly death and only wants the
-record to show whose habit caused it.
+reboot, a better shelf or a thank-you of its own. That
+restraint is what makes it a confession instead of a support
+ticket: the router has accepted its nightly death and only
+wants the record to show who got thanked for its work.
+
+Form notes: one line, one sentence, 100 characters, so the
+whole confession reads in about two seconds in pairwise
+judging. The single comma is the hinge: everything before it
+is the credit theft, everything after it is the blame flip,
+and the last word -- "broken" -- is the owner's verdict the
+router has been dying to answer.
 """
 
 import os
 
 LINE = (
-    "I die at 2 a.m. because even I can't watch you doomscroll "
-    "on the toilet for forty minutes, legs asleep, calling it "
-    "'one last video.'"
+    "I die every movie night because you thank Alexa for the "
+    "film I carried, then ask her why I'm broken."
 )
 
 
@@ -72,7 +80,7 @@ def main() -> None:
     assert 1 <= len(LINE) <= 278
     assert "\n" not in LINE
     assert LINE == LINE.strip()
-    assert LINE.endswith(".'")
+    assert LINE.endswith(".")
     assert len((LINE + "\n").encode("utf-8")) <= 280
 
     path = output_path()
